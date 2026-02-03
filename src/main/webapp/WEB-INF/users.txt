@@ -1,0 +1,5 @@
+sisdis,1234,Sisuru,Disnaka,sisurudisnaka001@gmail.com,0778764586,21
+Kuku,Methpani1996,Kusalya,Methpani,Kusalyamapa@gmail.com,0701048690,21
+testing,12345,temp,my,sisurudisnaka001@gmail.com,0778764586,21
+sisuru,12345,Sisuru,Disnaka,sisurudisnaka001@gmail.com,0778764586,21
+TestUser,123,test,web,test@gmail.com,123456754,10
